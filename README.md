@@ -3,20 +3,26 @@ Advent of Code Problems and My Solutions
 
 Home: https://adventofcode.com
 
+Setup: [docs/setup.md](docs/setup.md)
+
+## 2026 Event
+
+* [Day 1](2026/Day%2001/README.md) not yet started
+
 ## 2025 Event
 
-* [Day 1](2025/Day%2001/README.md) not yet started
-* [Day 2](2025/Day%2002/README.md) not yet started
-* [Day 3](2025/Day%2003/README.md) not yet started
-* [Day 4](2025/Day%2004/README.md) not yet started
-* [Day 5](2025/Day%2005/README.md) not yet started
-* [Day 6](2025/Day%2006/README.md) not yet started
-* [Day 7](2025/Day%2007/README.md) not yet started
-* [Day 8](2025/Day%2008/README.md) not yet started
-* [Day 9](2025/Day%2009/README.md) not yet started
-* [Day 10](2025/Day%2010/README.md) not yet started
-* [Day 11](2025/Day%2011/README.md) not yet started
-* [Day 12](2025/Day%2012/README.md) not yet started
+* [Day 1](2025/Day%2001/README.md) both parts solved
+* [Day 2](2025/Day%2002/README.md) both parts solved
+* [Day 3](2025/Day%2003/README.md) both parts solved
+* [Day 4](2025/Day%2004/README.md) both parts solved
+* [Day 5](2025/Day%2005/README.md) both parts solved
+* [Day 6](2025/Day%2006/README.md) both parts solved
+* [Day 7](2025/Day%2007/README.md) both parts solved
+* [Day 8](2025/Day%2008/README.md) both parts solved
+* [Day 9](2025/Day%2009/README.md) both parts solved
+* [Day 10](2025/Day%2010/README.md) part one solved
+* [Day 11](2025/Day%2011/README.md) part one solved
+* [Day 12](2025/Day%2012/README.md) neither part solved
 
 ## 2024 Event
 
