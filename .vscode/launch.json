@@ -5,13 +5,12 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "AoC: current file (input.txt)",
+            "name": "AoC: current file no arguments",
             "type": "debugpy",
             "request": "launch",
             "program": "${file}",
             "cwd": "${fileDirname}",
             "python": "${fileDirname}/../.venv/Scripts/python.exe",
-            "args": ["input.txt"],
             "console": "integratedTerminal"
         },
         {
@@ -22,6 +21,16 @@
             "cwd": "${fileDirname}",
             "python": "${fileDirname}/../.venv/Scripts/python.exe",
             "args": "${command:pickArgs}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "AoC: current file with sample",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "python": "${fileDirname}/../.venv/Scripts/python.exe",
+            "args": ["sample2a.txt"],
             "console": "integratedTerminal"
         }
     ]
