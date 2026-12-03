@@ -1,0 +1,11 @@
+; answer = 32
+rybryb
+
+; answer = 33
+vrvbvg
+
+; answer = 55
+groovyyoyo
+
+; answer = 103
+roygbvroygbvroygbv

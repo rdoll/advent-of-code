@@ -4,6 +4,9 @@
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
+
+
+
         {
             "name": "AoC: current file no arguments",
             "type": "debugpy",
@@ -30,7 +33,7 @@
             "program": "${file}",
             "cwd": "${fileDirname}",
             "python": "${fileDirname}/../.venv/Scripts/python.exe",
-            "args": ["sample2a.txt"],
+            "args": ["-d", "sample2x.txt"],
             "console": "integratedTerminal"
         }
     ]

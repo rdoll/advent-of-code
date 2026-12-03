@@ -1,0 +1,11 @@
+; answer = 16
+obbvb
+
+; answer = 11
+roygbv
+
+; answer = 30
+vbgyor
+
+; answer = 35
+vvvvvv

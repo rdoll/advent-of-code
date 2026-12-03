@@ -46,3 +46,4 @@ Never fetch puzzle text or inputs from adventofcode.com.
 |------|-------------|----------------------|
 | Start a new year | `/aoc-new-year [YYYY]` | [.claude/skills/aoc-new-year/SKILL.md](.claude/skills/aoc-new-year/SKILL.md) |
 | Start a new day | `/aoc-new-day [YYYY] [D]` | [.claude/skills/aoc-new-day/SKILL.md](.claude/skills/aoc-new-day/SKILL.md) |
+| Complete a day | `/aoc-commit-day [YYYY] [D]` | [.claude/skills/aoc-commit-day/SKILL.md](.claude/skills/aoc-commit-day/SKILL.md) |

@@ -1,6 +1,6 @@
 ---
 name: aoc-new-day
-description: Start a new Advent of Code day - create YYYY/Day NN seeded with the previous day's part 1 files and list it in the root README. Use when the user asks to add, start or set up a new AoC day.
+description: Start a new Advent of Code day - create YYYY/Day NN seeded with the previous day's part 1 and part 2 files and list it in the root README. Use when the user asks to add, start or set up a new AoC day.
 argument-hint: "[YYYY] [D]"
 ---
 
@@ -30,13 +30,18 @@ Copy these files from the source unchanged. Skip any that are missing and say so
 - `input.txt`
 - `part1-output.txt`
 - every `sample1*.txt`
-
-Do not copy any part 2 files: `README2.md`, `part2.py`, `part2-output.txt`, `sample2*.txt`.
+- `README2.md`
+- `part2.py`
+- `part2-output.txt`
+- every `sample2*.txt`
 
 Then make only these edits to the copies:
 
 - `README.md`: the heading becomes `# YEAR Day NN`, and the puzzle URL becomes `https://adventofcode.com/YEAR/day/DAY` (no leading zero).
+- `README2.md`: the heading becomes `# YEAR Day NN`, and the puzzle URL becomes `https://adventofcode.com/YEAR/day/DAY#part2` (no leading zero).
+- `README.md` and `README2.md`: every `<article ...>...</article>` element, including its tags and everything between them, is replaced with `TBD`.
 - `part1.py`: the argparse description becomes `Advent of Code YEAR Day NN Part 1 Solution`.
+- `part2.py`: the argparse description becomes `Advent of Code YEAR Day NN Part 2 Solution`.
 
 ## 4. Update the root README.md
 
