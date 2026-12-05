@@ -9,6 +9,7 @@ Setup: [docs/setup.md](docs/setup.md)
 
 * [Day 1](2026/Day%2001/README.md) both parts solved
 * [Day 2](2026/Day%2002/README.md) both parts solved
+* [Day 3](2026/Day%2003/README.md) part one solved
 
 ## 2025 Event
 
