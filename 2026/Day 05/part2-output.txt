@@ -1,0 +1,9 @@
+$ uv run ./part2.py sample2x.txt
+2026-12-05 22:21:52,666 INFO   : Starting ./part2.py to read sample2x.txt...
+2026-12-05 22:21:52,667 INFO   : Found known_answer=35332647
+...
+2026-12-05 22:18:44,388 DEBUG  :   new result #8031 is 7943: [[9], [9], [9], [9], [/2], [/2], [/2], [bksp], [*9], [oct], [oct], [/2], [oct], [oct], [/2], [oct], [/2], [oct], [1->9]]
+2026-12-05 22:18:46,893 DEBUG  :   new result #8032 is 7994: [[9], [9], [9], [9], [/2], [/2], [/2], [bksp], [*9], [oct], [bksp], [oct], [9], [oct], [/2], [1->9], [/2], [oct], [oct], [1->9]]
+^C
+
+$
